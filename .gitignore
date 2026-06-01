@@ -1,0 +1,151 @@
+# ============================================================
+# 混合检索文献问答与溯源系统 — .gitignore (极完整版)
+# ============================================================
+# 本文件针对 AI / NLP 项目量身定制，覆盖:
+#   - 大模型权重文件（.safetensors, .bin, .gguf, .pt, .pth）
+#   - HuggingFace 缓存目录
+#   - 虚拟环境 & IDE 配置
+#   - PDF 文献 & 处理后的数据文件
+#   - 向量索引 & 模型缓存
+# ============================================================
+
+# ── Python 缓存 ──────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+.python-version
+
+# ── 虚拟环境 ──────────────────────────────────────────
+.venv/
+venv/
+env/
+.venv*/
+venv*/
+ENV/
+env.bak/
+
+# ── 环境变量（含 API Key，切勿提交！） ─────────────────
+.env
+.env.local
+.env.*.local
+*.env
+
+# ── IDE / 编辑器 ─────────────────────────────────────
+.idea/
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+.history/
+.ionide/
+
+# ── Jupyter Notebook ────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+.jupyter/
+
+# ── 操作系统 ──────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ── HuggingFace / 模型缓存（大文件，切勿提交！） ─────
+huggingface/
+.cache/
+.cache/huggingface/
+HF_HOME/
+TRANSFORMERS_CACHE/
+HUGGINGFACE_HUB_CACHE/
+models/
+model/
+checkpoint*/
+output/
+runs/
+wandb/
+*.safetensors
+*.bin
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.hdf5
+*.gguf
+*.ggml
+*.onnx
+
+# ── PyTorch / CUDA 临时文件 ──────────────────────────
+*.cubin
+*.fatbin
+*.ptx
+*.nvfatb
+
+# ── 数据文件（PDF / 处理后数据 / 索引 — 大文件不纳入版本控制） ──
+data/raw/
+!data/raw/.gitkeep
+data/processed/
+!data/processed/.gitkeep
+data/index/
+!data/index/.gitkeep
+*.pdf
+*.PDF
+*.jsonl
+
+# ── 日志 & 临时文件 ──────────────────────────────────
+*.log
+*.out
+*.tmp
+*.temp
+logs/
+log/
+
+# ── 测试 & 覆盖率 ────────────────────────────────────
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# ── 构建 / 分发 ──────────────────────────────────────
+build/
+dist/
+*.whl
+*.tar.gz
+*.zip
+
+# ── Docker / 容器 ────────────────────────────────────
+.docker/
+docker-compose.override.yml
+
+# ── Streamlit 缓存 ───────────────────────────────────
+.streamlit/secrets.toml
+
+# ── macOS .DS_Store 扩散防御 ─────────────────────────
+**/.DS_Store
+
+# ── 密钥 / 凭证（任何形式） ──────────────────────────
+*.pem
+*.key
+*.crt
+credentials.json
+service-account.json
+secrets.yaml
+secrets.yml
